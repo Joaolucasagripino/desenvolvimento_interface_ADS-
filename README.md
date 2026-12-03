@@ -2,20 +2,20 @@
 
 Repositório das atividades práticas da disciplina **Desenvolvimento de Interface** do curso de Análise e Desenvolvimento de Sistemas.
 
+O projeto reúne exercícios de HTML, CSS e JavaScript, materiais de apoio e aplicações desenvolvidas ao longo das aulas.
+
 ## Conteúdo
 
-O repositório reúne materiais, exercícios e projetos com HTML, CSS e JavaScript:
+- **JavaScript/** — materiais didáticos, exercícios no console e arquivos de apoio da Aula 1.
+- **ProjetosWeb/** — páginas, laboratórios e projetos desenvolvidos nas aulas práticas.
 
-- **JavaScript/** — material da Aula 1, lista de exercícios, PDFs e atividades realizadas no console.
-- **ProjetosWeb/** — páginas e laboratórios desenvolvidos em HTML, CSS e JavaScript.
+## Tecnologias utilizadas
 
-## Tecnologias
+- **HTML5** — estruturação das páginas e formulários
+- **CSS3** — layout e estilização
+- **JavaScript** — interatividade, validação e lógica das aplicações
 
-- HTML5
-- CSS3
-- JavaScript
-
-## Estrutura atual
+## Estrutura do repositório
 
 ```text
 .
@@ -33,37 +33,88 @@ O repositório reúne materiais, exercícios e projetos com HTML, CSS e JavaScri
     └── Readme.md
 ```
 
-## Projetos em destaque
+## Atividades desenvolvidas
 
-### Primeira página
+### MinhaPrimeiraPagina
 
-Página HTML sobre Nicolas Cage, criada com HTML, uma imagem e arquivos JavaScript e CSS associados.
+Primeira página desenvolvida em HTML, contendo:
+
+- cabeçalhos e parágrafos;
+- listas ordenadas e não ordenadas;
+- link externo;
+- imagem;
+- tabela;
+- arquivos CSS e JavaScript associados.
 
 ### Aula 1 — Introdução ao JavaScript
 
-Laboratórios com entrada de dados no console e no navegador:
+Atividades introdutórias sobre JavaScript executado no navegador e no console:
 
+- integração entre HTML e JavaScript;
+- leitura e processamento de dados;
+- operações com dois números;
 - verificação de notas;
-- cálculo de operações;
-- calculadora de média;
-- organização de arquivos HTML, CSS e JavaScript.
+- cálculo de média;
+- registros visuais das atividades.
 
-### Aula 2 — Condicionais
+Os laboratórios estão organizados em:
 
-Exercícios com validação de dados e tomada de decisão:
+- `lab01_aula01`;
+- `lab02-aula01`;
+- `lab03-aula01`;
+- `script`.
 
-- verificador de idade;
-- validação de campos vazios e valores fora do intervalo permitido.
+### Aula 2 — Condicionais e validação
 
-### Aula 3 — Funções e classificação
+Exercícios com entrada de dados e estruturas condicionais:
 
-Aplicação para calcular a média de três notas e informar a situação do estudante:
+- verificação de idade;
+- validação de campos vazios;
+- validação de números inteiros;
+- classificação entre menor e maior de idade;
+- evidências em imagens das execuções.
 
-- aprovado para média igual ou superior a 7;
-- recuperação para média entre 5 e 6,9;
-- reprovado para média inferior a 5;
-- validação de nome e notas entre 0 e 10.
+Os laboratórios estão organizados em:
 
+- `lab01_aula02`;
+- `lab02-aula02`.
+
+### Aula 3 — Funções e classificação de notas
+
+Aplicação web para calcular a média de três notas e informar a situação do estudante.
+
+Recursos implementados:
+
+- formulário com nome e três notas;
+- validação de campos vazios;
+- validação de notas entre 0 e 10;
+- cálculo da média;
+- classificação do resultado;
+- registro dos casos de teste;
+- capturas de tela das verificações.
+
+| Média | Situação |
+|---:|---|
+| Maior ou igual a 7 | Aprovado |
+| Maior ou igual a 5 | Recuperação |
+| Menor que 5 | Reprovado |
+
+## JavaScript
+
+A pasta `JavaScript/` reúne o material da Aula 1:
+
+- lista de exercícios para o console;
+- material didático em Markdown e PDF;
+- atividade prática de JavaScript;
+
+## Como executar os projetos
+
+Os projetos com arquivo `index.html` podem ser executados diretamente no navegador:
+
+1. Entre na pasta do projeto desejado.
+2. Abra o arquivo `index.html`.
+
+Também é possível utilizar a extensão **Live Server** no VS Code para executar e visualizar as páginas.
 
 ## Autor
 
