@@ -64,12 +64,6 @@ Aplicação para calcular a média de três notas e informar a situação do est
 - reprovado para média inferior a 5;
 - validação de nome e notas entre 0 e 10.
 
-## Como executar
-
-1. Clone ou baixe este repositório.
-2. Abra a pasta do projeto desejado.
-3. Execute o arquivo `index.html` em um navegador moderno.
-4. Para exercícios do console, abra o DevTools com `F12` e use a aba **Console**.
 
 ## Autor
 
