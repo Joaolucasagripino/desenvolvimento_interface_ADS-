@@ -2,20 +2,20 @@ main-BFejJAES.js:sourcemap:5 Olá, mundo!
 console.log(10+5)
 VM1361:1 15
 undefined
-console.log("Meu nome é João Lucas")
-VM1484:1 Meu nome é João Lucas
+console.log("Meu nome é Renan Souza")
+VM1484:1 Meu nome é Renan Souza
 undefined
-console.log("Meu nome é João Lucas");
-VM1498:1 Meu nome é João Lucas
+console.log("Meu nome é Renan Souza");
+VM1498:1 Meu nome é Renan Souza
 undefined
-const nome = "João Lucas";
+const nome = "Renan Souza";
 undefined
-const idade = 20;
+const idade = 25;
 undefined
 nome
-'João Lucas'
+'Renan SOuza'
 idade
-20
+25
 const idade = 19;
 undefined
 idade
